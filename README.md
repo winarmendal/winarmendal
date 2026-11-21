@@ -12,9 +12,9 @@ What I build there:
 
 I mostly write Go and TypeScript on Postgres, and a lot of it ships through AI coding agents that I plan and review.
 
-On the side I make small tools for my own Linux setup:
+On the side I make small tools for my own Linux setup using AI for fun :
 
-- [id-dictation](https://github.com/winarmendal/id-dictation) is offline voice dictation for GNOME Wayland that handles Indonesian and English mixed in one sentence.
+- [id-dictation](https://github.com/winarmendal/id-dictation) is offline voice dictation for GNOME Wayland that handles Indonesian and English mixed in one sentence. I use this for transcribing my voice back then when Claude was still sucks at dictating Bahasa Indonesia. Lately I use this for transcribing Meetings with my client.
 - [ai-usage-stats-gnome](https://github.com/winarmendal/ai-usage-stats-gnome) puts Claude Code, Codex, Grok and OpenCode usage limits in the GNOME top bar.
 
 Reach me at [konsinus.com](https://konsinus.com), [LinkedIn](https://www.linkedin.com/in/win-armendal-624215222) or winarmendal@konsinus.com.
