@@ -2,8 +2,6 @@
 
 Frontend and product engineer from Indonesia. I design and build the interfaces for operations software (dense tables, forms, and admin workflows) in Next.js, React, and TypeScript, and I debug them when the data or the desktop does not cooperate.
 
-I co-founded [KONSINUS](https://konsinus.com), a digital, tax and finance partner for small businesses. My partner runs the tax and finance side. I decide what we build, then build it. That includes how the products look, a good deal of the marketing, and the pitch decks and demos we sell with.
-
 Most of the production work is private client and company code: back-office and bookkeeping systems for Indonesian businesses, including ERP-style operations software. One of those systems already runs a client's operations every day. I also work on our internal platform, where AI agents go through permission-checked, audited tools instead of touching the database directly, and on a path where a model can propose an action and plain rules in code decide whether it happens.
 
 The usual stack is Next.js, React, TypeScript, and Go on Postgres. A lot of it ships through AI coding agents that I plan and review.
@@ -16,7 +14,7 @@ The usual stack is Next.js, React, TypeScript, and Go on Postgres. A lot of it s
 ![Postgres](https://img.shields.io/badge/Postgres-222222?logo=postgresql&logoColor=4169E1)
 ![Linux](https://img.shields.io/badge/Linux-222222?logo=linux&logoColor=white)
 
-### Production work: Next.js / React / TypeScript (client & company work, NDA)
+### Production work: Next.js / React / TypeScript (client & company work, NDA, and some of them are on gitlab and bitbucket)
 
 Code stays private. These are anonymized screenshots of UIs I designed and built. Names, photos, and personal data are blurred.
 
